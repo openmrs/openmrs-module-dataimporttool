@@ -33,18 +33,17 @@
 		<url>https://github.com/openmrs/openmrs-module-dataimporttool.git</url>
 	</scm>
 	
-	<!-- TODO: Distribution Management link to be added once  module is ready.-->
 	<distributionManagement>
 		<repository>
 			<id>openmrs-repo-modules</id>
 			<name>Modules</name>
-			<url />
+			<url>https://mavenrepo.openmrs.org/modules</url>
 		</repository>
-        <snapshotRepository>
-            <id>openmrs-repo-snapshots</id>
-            <name>OpenMRS Snapshots</name>
-            <url />
-        </snapshotRepository>
+		<snapshotRepository>
+			<id>openmrs-repo-snapshots</id>
+			<name>OpenMRS Snapshots</name>
+			<url>https://mavenrepo.openmrs.org/snapshots</url>
+		</snapshotRepository>
 	</distributionManagement>
 
 	<modules>
